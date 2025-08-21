@@ -1,0 +1,29 @@
+{
+  "name": "whack-a-mole-3d",
+  "version": "1.0.0",
+  "description": "An interactive 3D version of the classic Whack-a-Mole game built with Three.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "threejs",
+    "3d",
+    "game",
+    "whack-a-mole",
+    "webgl",
+    "interactive",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/whack-a-mole-3d.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/whack-a-mole-3d/issues"
+  },
+  "homepage": "https://github.com/yourusername/whack-a-mole-3d#readme"
+}
